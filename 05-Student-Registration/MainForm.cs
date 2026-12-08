@@ -1,4 +1,4 @@
-namespace Lab05.StudentRegistration;
+﻿namespace Lab05.StudentRegistration;
 
 public partial class MainForm : Form
 {
@@ -137,9 +137,9 @@ public partial class MainForm : Form
     internal void Verify()
     {
         LoadProfile(this, EventArgs.Empty);
-        if (studentGrid.Rows.Count != 1 || nameBox.Text != "Жишээ оюутан" || !phoneBox.MaskCompleted
-            || !birthBox.Checked || birthBox.Value.Date != new DateTime(2000, 1, 1) || departmentTree.SelectedNode?.Text != "Мэдээлэл зүйн тэнхим" || photoBox.Image is not null
-            || !detailsBox.Text.Contains("2000-01-01") || !detailsBox.Text.Contains("Мэдээлэл зүйн тэнхим")) throw new InvalidOperationException("Profile defaults");
+        if (studentGrid.Rows.Count != 1 || nameBox.Text != "Б.Төгөлдөр" || !phoneBox.MaskCompleted
+            || !birthBox.Checked || birthBox.Value.Date != new DateTime(2006, 11, 4) || departmentTree.SelectedNode?.Text != "Мэдээлэл зүйн тэнхим" || photoBox.Image is null || photoBox.Image.Width != 2048
+            || !detailsBox.Text.Contains("2006-11-04") || !detailsBox.Text.Contains("Мэдээлэл зүйн тэнхим")) throw new InvalidOperationException("Profile defaults");
         ClearClick(this, new LinkLabelLinkClickedEventArgs(null));
         if (ValidateInput().Length == 0 || studentGrid.Rows.Count != 1) throw new InvalidOperationException("Clear and validate");
         codeBox.Text = "TEST"; nameBox.Text = "Жишээ"; phoneBox.Text = "00000000";

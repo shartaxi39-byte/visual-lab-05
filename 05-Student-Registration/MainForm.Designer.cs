@@ -1,4 +1,4 @@
-#nullable disable
+﻿#nullable disable
 namespace Lab05.StudentRegistration;
 partial class MainForm
 {
@@ -33,6 +33,7 @@ partial class MainForm
 
     private void InitializeComponent()
     {
+        System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(MainForm));
         headingLabel = new Label();
         codeLabel = new Label();
         codeBox = new TextBox();
@@ -92,7 +93,7 @@ partial class MainForm
         codeBox.Location = new Point(121, 55);
         codeBox.Size = new Size(128, 25);
         codeBox.TabIndex = 2;
-        codeBox.Text = "DEMO-001";
+        codeBox.Text = "M.IT24D031";
         codeBox.MaxLength = 24;
         Controls.Add(codeBox);
         scholarshipBox.Name = "scholarshipBox";
@@ -140,7 +141,7 @@ partial class MainForm
         ageBox.Size = new Size(115, 25);
         ageBox.TabIndex = 9;
         ageBox.Maximum = 120;
-        ageBox.Value = 0;
+        ageBox.Value = 20;
         Controls.Add(ageBox);
         nameLabel.Name = "nameLabel";
         nameLabel.Location = new Point(22, 351);
@@ -152,7 +153,7 @@ partial class MainForm
         nameBox.Location = new Point(121, 348);
         nameBox.Size = new Size(115, 25);
         nameBox.TabIndex = 11;
-        nameBox.Text = "Жишээ оюутан";
+        nameBox.Text = "Б.Төгөлдөр";
         nameBox.MaxLength = 80;
         Controls.Add(nameBox);
         phoneLabel.Name = "phoneLabel";
@@ -166,7 +167,7 @@ partial class MainForm
         phoneBox.Size = new Size(115, 25);
         phoneBox.TabIndex = 13;
         phoneBox.Mask = "00000000";
-        phoneBox.Text = "00000000";
+        phoneBox.Text = "94009482";
         Controls.Add(phoneBox);
         birthLabel.Name = "birthLabel";
         birthLabel.Location = new Point(22, 417);
@@ -181,7 +182,7 @@ partial class MainForm
         birthBox.Format = DateTimePickerFormat.Custom;
         birthBox.CustomFormat = "yyyy-MM-dd";
         birthBox.ShowCheckBox = true;
-        birthBox.Value = new DateTime(2000, 1, 1);
+        birthBox.Value = new DateTime(2006, 11, 4);
         birthBox.Checked = true;
         birthBox.ValueChanged += BirthChanged;
         Controls.Add(birthBox);
@@ -224,6 +225,7 @@ partial class MainForm
         photoBox.BorderStyle = BorderStyle.FixedSingle;
         photoBox.BackColor = Color.White;
         photoBox.SizeMode = PictureBoxSizeMode.Zoom;
+        photoBox.Image = (Image)resources.GetObject("photoBox.Image");
         photoBox.Cursor = Cursors.Hand;
         photoBox.Click += PhotoClick;
         Controls.Add(photoBox);
@@ -268,7 +270,7 @@ partial class MainForm
         detailsBox.ReadOnly = true;
         detailsBox.BackColor = Color.White;
         detailsBox.DetectUrls = false;
-        detailsBox.Text = "Оюутны бүртгэл\nНэр: Жишээ оюутан\nКод: DEMO-001\nУтас: 00000000\nНас: —\nТөрсөн огноо: 2000-01-01\nТэнхим: Мэдээлэл зүйн тэнхим\nМэргэжил: Мэдээлэл зүйн багш";
+        detailsBox.Text = "Оюутны бүртгэл\nНэр: Б.Төгөлдөр\nКод: M.IT24D031\nУтас: 94009482\nНас: 20\nТөрсөн огноо: 2006-11-04\nТэнхим: Мэдээлэл зүйн тэнхим\nМэргэжил: Мэдээлэл зүйн багш";
         Controls.Add(detailsBox);
         AutoScaleDimensions = new SizeF(7F, 15F);
         AutoScaleMode = AutoScaleMode.Font;
